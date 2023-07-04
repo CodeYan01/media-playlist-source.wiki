@@ -2,6 +2,8 @@
 
 This is an OBS Plugin that serves as an alternative to VLC Video Source. It uses the Media Source internally.
 
+See also the guides in the sidebar.
+
 ## Features
 
 - Allows editing the playlist without restarting the video, even if files are
