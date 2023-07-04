@@ -12,6 +12,7 @@ To restore the backup, just click `Scene Collection > Import` and select the bac
 ## Install as a portable installation
 
 A portable OBS installation saves the OBS profiles and scene collections to the same folder as the OBS folder, which means that existing profiles and scene collections in the normal OBS installation will not be used, as if you made a new user. Download [obs-studio-windows-x64-4c46db596.zip](https://github.com/CodeYan01/obs-studio/releases/download/29.1.3-pr8051/obs-studio-windows-x64-4c46db596.zip). Right click the zip, then extract the contents.
+
 ![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/38ee394f-1e14-4e1f-aabc-1dfa8f1e058b)
 
 Inside the zip, there is another zip. Repeat the extraction process.
