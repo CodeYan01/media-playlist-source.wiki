@@ -21,7 +21,7 @@ Inside the zip, there is another zip. Repeat the extraction process.
 **IMPORTANT**: Next, open Notepad and save it with the filename "portable_mode.txt" (keep the contents empty), in the obs-studio folder.
 ![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/17e292a6-9433-4df0-8118-fa1fd1f7831a)
 
-### Note: If you run OBS without this file, it will use the existing scene collections but without the other plugins you have already installed, which can cause you to break your setup. If you manage to break it, you can import your backup.
+*Note: If you run OBS without this file, it will use the existing scene collections but without the other plugins you have already installed, which can cause you to break your setup. If you manage to break it, you can import your backup.*
 
 Then, open the `bin\64bit` folder, and right click 'obs64.exe', and click Create Shortcut.
 ![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/a8b6dff5-0bd3-444a-a4e0-5ccca904539e)
