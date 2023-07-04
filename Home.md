@@ -12,11 +12,11 @@ reordered.
 - Saves the currently playing file so it would be played when OBS restarts.
 - Allows selecting a file or folder item from the list to play.
 - Shuffling (Based on VLC 4's implementation)
-- - Allows adding/removing items from the playlist without the need to
+  - Allows adding/removing items from the playlist without the need to
 reshuffle. The shuffling order of already played items will be saved, so
 clicking Previous Item will still play the previous item. Selecting a file or
 folder item also does not break the history.
-- - Reshuffles when the last file in the playlist is played out, without
+  - Reshuffles when the last file in the playlist is played out, without
 affecting history.
 - Shows the filename of the current file in the Properties window.
 - Has an option to play the first file or the current file when the source is
