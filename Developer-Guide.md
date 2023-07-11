@@ -1,6 +1,6 @@
 # Building from source
 
-`git checkout` this repo, or download it as zip and extract. Then you can run the `Build-Windows.ps1`, 'build-macos.zsh', 'build-linux.zsh', or 'build-linux.sh' scripts
+`git checkout` this repo, or download it as zip and extract. Then you can run the `Build-Windows.ps1`, `build-macos.zsh`, `build-linux.zsh`, or `build-linux.sh` scripts
 
 # Interacting with the source
 To find out the keys used in the source [settings](https://docs.obsproject.com/reference-sources#c.obs_source_get_settings),
