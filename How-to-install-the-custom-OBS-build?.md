@@ -24,7 +24,7 @@ Inside the zip, there is another zip. Repeat the extraction process.
 *Note: If you run OBS without this file, it will use the existing scene collections but without the other plugins you have already installed, which can cause you to break your setup. If you manage to break it, you can import your backup.*
 
 Then, open the `bin\64bit` folder, and right click 'obs64.exe', and click Create Shortcut.
-![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/e4e8b77e-855c-430d-af14-64f8141ed105)
+![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/0f2d5275-9e17-41e1-af94-a1c624470419)
 
 You can double click that shortcut to run the program, and you can move that shortcut anywhere you want. 
 If you prefer, you can also move the created folder anywhere you want.
