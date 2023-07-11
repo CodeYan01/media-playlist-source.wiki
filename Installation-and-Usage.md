@@ -8,6 +8,7 @@ If you had not done so yet, see [How to install the custom OBS build?](https://g
 2. Run the installer. If it warns about an unidentified author, choose Run anyway.
 
 3. Go through the license terms in the installer and pick the OBS Studio installation path, which will be where the plugin will be installed.
+
 ![image](https://github.com/CodeYan01/media-playlist-source/assets/65320293/227ce8bf-0f8b-47c6-a757-553d92ea034b)
 
 4. Go through the rest of the installer. If OBS Studio was open during the installation, reopen it.
